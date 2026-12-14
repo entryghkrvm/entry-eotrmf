@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header>
+      <img src="icons/icon32.png" width="24" height="24" alt="" />
+      <h1 data-i18n="popupTitle">Entry Comment Images</h1>
+    </header>
+
+    <p class="hint" data-i18n="popupHint"></p>
+
+    <label class="row range">
+      <span data-i18n="optMaxHeight"></span>
+      <input type="range" id="maxHeight" min="90" max="520" step="10" />
+      <output id="maxHeightOut"></output>
+    </label>
+
+    <label class="row range">
+      <span data-i18n="optEmoticonSize"></span>
+      <input type="range" id="emoticonSize" min="40" max="160" step="8" />
+      <output id="emoticonSizeOut"></output>
+    </label>
+
+    <p class="saved" id="saved" data-i18n="popupSaved" hidden></p>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
