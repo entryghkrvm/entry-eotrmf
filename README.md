@@ -17,3 +17,29 @@
 ## 4. 문의처
 개인정보처리방침과 관련된 문의는 아래 이메일로 연락해 주시기 바랍니다.
 - 이메일: stjang78@gmail.com
+
+
+
+Privacy Policy
+
+The Entry Comment Images (엔트리 댓글 이미지) extension values user privacy and complies with applicable laws and Chrome Web Store policies.
+
+1. Data Collected and Processed
+
+This extension does not collect or transmit any personal information or user data to any external server owned by the developer. It only processes the following data to provide its features:
+• User-Uploaded Images: Image files directly selected by the user to attach to comments/posts or to register as stickers/emoticons.
+• Local and Sync Storage (chrome.storage) Data: The user's saved list of stickers/emoticons and image display size settings.
+
+2. Purpose of Data Use and Transmission
+
+• Image Upload: Used solely to upload images via the official Entry (playentry.org) server upload feature and display them in comments.
+• Storage of Settings and Stickers: Stored exclusively within the browser's internal storage (storage.local and storage.sync) to maintain user-saved stickers/emoticons and display size preferences.
+
+3. Third-Party Sharing and Disclosure
+
+This extension does not sell, share, or transmit user data to any external third parties.
+
+4. Contact Information
+
+If you have any questions regarding this Privacy Policy, please contact us via the email below:
+• Email: stjang78@gmail.com
